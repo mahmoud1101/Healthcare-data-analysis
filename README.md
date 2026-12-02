@@ -1,53 +1,35 @@
 # Healthcare Data Analysis and Prediction
 
-## Project Status
-
-In progress
-
 ## Overview
 
-This project explores a public healthcare dataset using Python. The goal is to clean and analyze the data, identify meaningful patterns, create clear visualizations, and develop a machine-learning model for prediction.
+This project demonstrates a complete, reproducible machine-learning workflow on the public Wisconsin Diagnostic Breast Cancer dataset bundled with scikit-learn. The dataset contains anonymized numeric measurements of cell nuclei and a diagnosis target with benign and malignant classes.
 
 ## Objectives
 
-- Understand the structure and quality of the dataset
-- Clean missing or inconsistent data
-- Perform exploratory data analysis
-- Identify important patterns and relationships
-- Create informative visualizations
-- Train and evaluate a machine-learning model
-- Communicate the results clearly
+- Load and inspect a real public healthcare-related dataset
+- Explore the class distribution
+- Prepare the data for modelling
+- Train a logistic-regression classifier
+- Evaluate the model with accuracy, a confusion matrix, and a classification report
+- Communicate limitations responsibly
 
-## Tools and Technologies
+## Tools
 
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Scikit-learn
-- Jupyter Notebook
+Python, pandas, Matplotlib, and scikit-learn.
 
-## Planned Methodology
+## Run the analysis
 
-1. Load and inspect the dataset
-2. Clean and prepare the data
-3. Explore important variables
-4. Create visualizations
-5. Prepare features and the target variable
-6. Split the data into training and test sets
-7. Train a baseline machine-learning model
-8. Evaluate the model using suitable metrics
-9. Summarize findings and limitations
+```bash
+pip install -r requirements.txt
+python src/analyze.py
+```
 
-## Repository Structure
+The script creates:
 
-```text
-Healthcare-data-analysis/
-├── README.md
-├── data/
-├── notebooks/
-├── src/
-├── images/
-├── results/
-└── requirements.txt
+- `images/diagnosis_distribution.png`
+- `images/confusion_matrix.png`
+- `results/model_results.md`
+
+## Ethics and limitations
+
+This is an educational machine-learning project, not a medical diagnostic tool. The results must not be used for clinical decisions. The dataset is public and anonymized, and no personal patient information is included.
