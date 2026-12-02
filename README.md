@@ -33,3 +33,20 @@ The script creates:
 ## Ethics and limitations
 
 This is an educational machine-learning project, not a medical diagnostic tool. The results must not be used for clinical decisions. The dataset is public and anonymized, and no personal patient information is included.
+
+## Results
+
+The Logistic Regression model achieved:
+
+- Accuracy: **98.2%**
+- Test-set observations: **114**
+- Total observations: **569**
+- Features: **30**
+
+### Visualizations
+
+![Diagnosis distribution](diagnosis_distribution.png)
+
+![Confusion matrix](confusion_matrix.png)
+
+See the full classification report in [model_results.md](model_results.md).
